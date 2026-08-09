@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+build/
+.nuxt/
+.output/
+coverage/
+www/
+apps/ionic/dist/
+
+# Turbo
+.turbo/
+
+# Capacitor native platforms (di-generate ulang via `npx cap add`)
+apps/ionic/android/
+apps/ionic/ios/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+!.env*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Editor / IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+*.sw[mnpcod]
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tests
+*.tsbuildinfo
+.eslintcache
+
+# Runtime / temp
+.tmp
+.temp
+.temp/
+
+# Swagger / generated openapi (opsional: hapus baris ini jika ingin commit tipe hasil generate)
+packages/shared/src/api.d.ts
